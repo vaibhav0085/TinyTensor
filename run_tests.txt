@@ -1,0 +1,13 @@
+# --- TinyTensor Compiler Test Commands ---
+
+# 1. Change to the project directory in your MSYS2 terminal:
+cd /c/Users/vaiba/OneDrive/Desktop/synopsis/TinyTensor
+
+# 2. Configure the build with CMake (MinGW Makefiles generator):
+cmake -B build -G "MinGW Makefiles"
+
+# 3. Compile the C++20 code:
+cmake --build build
+
+# 4. Run the generated Compiler Test executable:
+./build/TinyTensor_Compiler.exe
